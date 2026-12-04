@@ -9,3 +9,4 @@ for letter in word:
         letter_count[letter] = 1
 
 print("Letter count:", letter_count)
+
