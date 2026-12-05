@@ -1,0 +1,20 @@
+2026-11-26 10:15:02 ERROR Database timeout
+2026-11-26 10:15:09 INFO User login successful
+2026-11-26 10:16:30 WARNING Disk usage at 85%
+2026-11-26 10:17:12 INFO Cache cleared successfully
+2026-11-26 10:18:05 INFO New user registered
+2026-11-26 10:18:47 WARNING Memory usage at 78%
+2026-11-26 10:19:20 ERROR Payment gateway failed
+2026-11-26 10:20:03 INFO File uploaded by user 42
+2026-11-26 10:21:44 INFO Backup started
+2026-11-26 10:22:15 WARNING Slow response from API
+2026-11-26 10:23:01 ERROR Failed to connect to Redis
+2026-11-26 10:24:38 INFO Backup completed
+2026-11-26 10:25:10 INFO Email sent to user 17
+2026-11-26 10:26:52 WARNING CPU usage at 91%
+2026-11-26 10:27:30 ERROR Null pointer in checkout service
+2026-11-26 10:28:09 INFO Session expired for user 8
+2026-11-26 10:29:41 WARNING Disk usage at 90%
+2026-11-26 10:30:18 ERROR Database timeout
+2026-11-26 10:31:05 INFO Admin login successful
+2026-11-26 10:32:27 WARNING Failed login attempts: 5
